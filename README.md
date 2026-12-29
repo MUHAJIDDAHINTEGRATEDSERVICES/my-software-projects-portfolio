@@ -1,9 +1,38 @@
 
+A central portfolio showcasing my software development projects, including completed, active, paused, and planned projects.
+
 # My Software Projects Portfolio
 
 A central portfolio of software projects built, maintained, or planned during my software development journey.
 
 This repository is an index and showcase. Each project keeps its own GitHub repository so that its source code, development history, and deployment can be managed independently.
+
+Professional Introduction
+
+I am an aspiring Software Developer and 3MTT Cohort 3 learner with a strong interest in building practical, user-focused digital solutions.
+
+I develop software projects that address real-world needs across areas such as business management, healthcare information, education, digital payments, and community knowledge sharing.
+
+My project experience includes designing and developing web-based applications, working with databases and APIs, managing source code with GitHub, and deploying applications to cloud platforms.
+
+I am continuously improving my skills through hands-on projects, technical learning, and practical problem-solving.
+
+This portfolio showcases my completed, active, and planned software projects, highlighting my learning journey, development experience, and commitment to building useful technology solutions.
+
+## Technology Stack
+
+Technology / Tool 
+HTML Tsarin shafukan yanar gizo
+CSS Tsara kamanni da responsive layouts
+JavaScript Frontend functionality
+TypeScript Backend/API development, musamman IMS
+SQL Aiki da bayanan database
+Git & GitHub Version control da adana source code
+Cloudflare Pages Hosting da deployment
+Cloudflare Workers Backend APIs
+Cloudflare D1 Database
+Neon PostgreSQL Database na MUHAJIDDAH-IMS
+Google Sheets Project tracking da rajistar
 
 ## Project Overview
 
